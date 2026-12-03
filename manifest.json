@@ -1,0 +1,22 @@
+{
+  "name": "Artelligence Super App",
+  "short_name": "Artelligence",
+  "description": "التطبيق المركزي الذاتي التحديث للنشرة الصباحية وإدارة الأفكار والمشاريع",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

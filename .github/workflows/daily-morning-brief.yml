@@ -1,0 +1,31 @@
+name: Daily Morning Brief
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # 07:00 AM Cairo Time (UTC+2)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Morning Brief Updater
+        run: python3 scripts/update_brief.py
+
+      - name: Commit and push updated brief
+        run: |
+          git config user.name "Artelligence Bot"
+          git config user.email "ahmedissam.work@gmail.com"
+          git add data/morning-brief.json
+          git diff --staged --quiet || (git commit -m "chore: update daily morning brief" && git push)

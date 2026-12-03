@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="manifest" href="manifest.json" />
   <title>Artelligence | ART • INTELLIGENCE • IMPACT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -205,6 +207,154 @@
       </div>
     </div>
   </footer>
+  <style>
+    .super-app-hub { padding: 2rem 0 5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .brief-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+    .brief-meta { font-size: 0.8rem; opacity: 0.7; margin-bottom: 0.4rem; display: flex; justify-content: space-between; }
+    .brief-actions { display: flex; gap: 0.5rem; margin-top: 0.75rem; }
+    .btn-sm { padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15); background: transparent; color: inherit; cursor: pointer; font-size: 0.85rem; }
+    .btn-sm.saved { background: rgba(255,255,255,0.15); border-color: #fff; }
+    .cmd-form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+    .cmd-input { flex: 1; padding: 0.65rem 0.9rem; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.05); color: #fff; }
+    .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(9,9,11,0.95); backdrop-filter: blur(12px); border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-around; padding: 0.6rem 0; z-index: 1000; }
+    .bottom-nav button { background: none; border: none; color: rgba(255,255,255,0.6); font-family: inherit; font-size: 0.85rem; cursor: pointer; padding: 0.35rem 0.75rem; border-radius: 8px; }
+    .bottom-nav button.active { color: #fff; background: rgba(255,255,255,0.1); font-weight: 700; }
+  </style>
+
+  <section class="super-app-hub" id="super-app">
+    <div class="container">
+      <div id="tab-brief" class="tab-panel active">
+        <h2>النشرة الصباحية الذكية</h2>
+        <p id="brief-summary" style="opacity:0.8; margin-bottom:1rem;">جاري تحميل مستجدات اليوم...</p>
+        <div id="brief-list"></div>
+      </div>
+
+      <div id="tab-command" class="tab-panel">
+        <h2>مركز الأوامر والأفكار</h2>
+        <form class="cmd-form" id="cmd-form">
+          <input type="text" id="cmd-input" class="cmd-input" placeholder="اكتب فكرة أو مهمة سريعة لتنفيذها..." required />
+          <button type="submit" class="btn-primary">حفظ</button>
+        </form>
+        <div id="cmd-list"></div>
+      </div>
+
+      <div id="tab-eco" class="tab-panel">
+        <h2>منظومة Artelligence</h2>
+        <div class="brief-card">
+          <h3>Artelligence Brief</h3>
+          <p>بوابة استقبال المشاريع والملخصات الاستراتيجية.</p>
+          <a href="https://ahmedissamramadan.github.io/artelligence-brief/brief.html" class="btn-sm" style="display:inline-block; margin-top:0.5rem;">فتح البوابة</a>
+        </div>
+        <div class="brief-card">
+          <h3>Artelligence Academy</h3>
+          <p>الأكاديمية والمحتوى التعليمي.</p>
+          <a href="https://ahmedissamramadan.github.io/artelligence-academy/" class="btn-sm" style="display:inline-block; margin-top:0.5rem;">فتح الأكاديمية</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="bottom-nav" aria-label="التنقل السريع">
+    <button type="button" class="active" data-tab="tab-brief">النشرة الصباحية</button>
+    <button type="button" data-tab="tab-command">مركز الأوامر</button>
+    <button type="button" data-tab="tab-eco">المنظومة</button>
+  </nav>
+
   <script src="assets/js/artelligence-ecosystem.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    // Tab switching
+    document.querySelectorAll('.bottom-nav button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.bottom-nav button').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Safe localStorage helper
+    const store = {
+      get(key, fallback) {
+        try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+      },
+      set(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+      }
+    };
+
+    // Load Morning Brief
+    async function loadBrief() {
+      const listEl = document.getElementById('brief-list');
+      const sumEl = document.getElementById('brief-summary');
+      const savedIds = store.get('art_saved_briefs', []);
+      try {
+        const res = await fetch('./data/morning-brief.json');
+        if (!res.ok) throw new Error('Network error');
+        const data = await res.json();
+        sumEl.textContent = `${data.date} (${data.updated_at || ''}) - ${data.summary}`;
+        listEl.innerHTML = (data.items || []).map((item) => {
+          const isSaved = savedIds.includes(item.id);
+          return `
+            <div class="brief-card">
+              <div class="brief-meta"><span>${item.category}</span></div>
+              <h3>${item.title}</h3>
+              <p style="opacity:0.85; font-size:0.9rem;">${item.impact}</p>
+              <div class="brief-actions">
+                <a href="${item.url}" target="_blank" class="btn-sm">قراءة المصدر</a>
+                <button type="button" class="btn-sm ${isSaved ? 'saved' : ''}" onclick="toggleSaveBrief('${item.id}', this)">${isSaved ? 'محفوظ' : 'حفظ'}</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch {
+        sumEl.textContent = 'تعذر تحميل النشرة الآن. تأكد من الاتصال أو أعد المحاولة.';
+      }
+    }
+
+    window.toggleSaveBrief = (id, btn) => {
+      const saved = store.get('art_saved_briefs', []);
+      const idx = saved.indexOf(id);
+      if (idx >= 0) { saved.splice(idx, 1); btn.classList.remove('saved'); btn.textContent = 'حفظ'; }
+      else { saved.push(id); btn.classList.add('saved'); btn.textContent = 'محفوظ'; }
+      store.set('art_saved_briefs', saved);
+    };
+
+    // Command Center
+    function renderCommands() {
+      const cmds = store.get('art_commands', []);
+      document.getElementById('cmd-list').innerHTML = cmds.map((c, i) => `
+        <div class="brief-card" style="display:flex; justify-content:space-between; align-items:center;">
+          <span>${c}</span>
+          <button type="button" class="btn-sm" onclick="removeCmd(${i})">تم</button>
+        </div>
+      `).join('');
+    }
+    window.removeCmd = (i) => {
+      const cmds = store.get('art_commands', []);
+      cmds.splice(i, 1);
+      store.set('art_commands', cmds);
+      renderCommands();
+    };
+    document.getElementById('cmd-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('cmd-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const cmds = store.get('art_commands', []);
+      cmds.unshift(val);
+      store.set('art_commands', cmds);
+      input.value = '';
+      renderCommands();
+    });
+
+    loadBrief();
+    renderCommands();
+  </script>
 </body>
 </html>
