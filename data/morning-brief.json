@@ -1,35 +1,63 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "techcrunch-ai-0-8274",
+      "id": "ai-&-tech-0-7906",
+      "title": "An Antikythera Field Trip",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://analogue.press/p/an-antikythera-field-trip"
+    },
+    {
+      "id": "ai-&-tech-1-9509",
+      "title": "Local models are good enough now",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+      "id": "ai-&-tech-2-197",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+    },
+    {
+      "id": "ai-&-tech-3-6622",
+      "title": "Minisign 2 Is Here",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://00f.net/2026/12/04/minisign2/"
+    },
+    {
+      "id": "techcrunch-ai-0-6499",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "id": "techcrunch-ai-1-9354",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "id": "techcrunch-ai-2-3947",
+      "title": "Jensen Huang does not recall",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "id": "techcrunch-ai-3-1530",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-    },
-    {
-      "id": "techcrunch-ai-1-8771",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    },
-    {
-      "id": "techcrunch-ai-2-2077",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-    },
-    {
-      "id": "techcrunch-ai-3-5102",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     }
   ]
 }
