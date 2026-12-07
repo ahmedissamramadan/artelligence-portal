@@ -1,63 +1,35 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-7906",
-      "title": "An Antikythera Field Trip",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://analogue.press/p/an-antikythera-field-trip"
-    },
-    {
-      "id": "ai-&-tech-1-9509",
-      "title": "Local models are good enough now",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
-    },
-    {
-      "id": "ai-&-tech-2-197",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
-    },
-    {
-      "id": "ai-&-tech-3-6622",
-      "title": "Minisign 2 Is Here",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://00f.net/2026/12/04/minisign2/"
-    },
-    {
-      "id": "techcrunch-ai-0-6499",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "id": "techcrunch-ai-0-4053",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
     },
     {
-      "id": "techcrunch-ai-1-9354",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "id": "techcrunch-ai-1-4520",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
     {
-      "id": "techcrunch-ai-2-3947",
-      "title": "Jensen Huang does not recall",
+      "id": "techcrunch-ai-2-6513",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
     },
     {
-      "id": "techcrunch-ai-3-1530",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "id": "techcrunch-ai-3-7309",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
     }
   ]
 }
