@@ -1,35 +1,63 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "techcrunch-ai-0-4053",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "category": "TechCrunch AI",
+      "id": "ai-&-tech-0-4696",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
     },
     {
-      "id": "techcrunch-ai-1-4520",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "category": "TechCrunch AI",
+      "id": "ai-&-tech-1-4338",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
     },
     {
-      "id": "techcrunch-ai-2-6513",
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "category": "TechCrunch AI",
+      "id": "ai-&-tech-2-5128",
+      "title": "Updates to R2 Pricing in 2027",
+      "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
     },
     {
-      "id": "techcrunch-ai-3-7309",
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "id": "ai-&-tech-3-2740",
+      "title": "Donald Knuth, Near the End",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "id": "techcrunch-ai-0-3214",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "id": "techcrunch-ai-1-3902",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "id": "techcrunch-ai-2-4922",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+    },
+    {
+      "id": "techcrunch-ai-3-843",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
     }
   ]
 }
