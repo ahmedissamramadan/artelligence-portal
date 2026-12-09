@@ -1,63 +1,35 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-4696",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
-    },
-    {
-      "id": "ai-&-tech-1-4338",
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
-    },
-    {
-      "id": "ai-&-tech-2-5128",
-      "title": "Updates to R2 Pricing in 2027",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
-    },
-    {
-      "id": "ai-&-tech-3-2740",
-      "title": "Donald Knuth, Near the End",
-      "category": "AI & Tech",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-    },
-    {
-      "id": "techcrunch-ai-0-3214",
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "id": "techcrunch-ai-0-9393",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
     },
     {
-      "id": "techcrunch-ai-1-3902",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "id": "techcrunch-ai-1-5090",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
     },
     {
-      "id": "techcrunch-ai-2-4922",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "id": "techcrunch-ai-2-286",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
     },
     {
-      "id": "techcrunch-ai-3-843",
-      "title": "Roblox brings its AI game creation tool Build to the US",
+      "id": "techcrunch-ai-3-2343",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
     }
   ]
 }
