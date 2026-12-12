@@ -1,35 +1,63 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "techcrunch-ai-0-4954",
+      "id": "ai-&-tech-0-9651",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks"
+    },
+    {
+      "id": "ai-&-tech-1-5767",
+      "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://github.com/victorcarrico/oiapeda"
+    },
+    {
+      "id": "ai-&-tech-2-8313",
+      "title": "I looked at 767 YC startups",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://chrystianschutz.com/blog/yc-767-startups/"
+    },
+    {
+      "id": "ai-&-tech-3-7651",
+      "title": "Introducing Powercore | Tesla Megapack",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs"
+    },
+    {
+      "id": "techcrunch-ai-0-9973",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "id": "techcrunch-ai-1-3689",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "id": "techcrunch-ai-2-2816",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "id": "techcrunch-ai-3-6956",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-    },
-    {
-      "id": "techcrunch-ai-1-5295",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-    },
-    {
-      "id": "techcrunch-ai-2-5407",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-    },
-    {
-      "id": "techcrunch-ai-3-7730",
-      "title": "Jensen Huang had another bad day in Congress",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
     }
   ]
 }
