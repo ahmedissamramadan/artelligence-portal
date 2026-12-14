@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-3009",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "id": "ai-&-tech-0-7183",
+      "title": "PqSniff – find TLS and SSH connections on your network that are post-quantum",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+      "url": "https://github.com/xydac/pqsniff"
     },
     {
-      "id": "ai-&-tech-1-2628",
-      "title": "Google Fi adds Verizon as a second 5G network",
+      "id": "ai-&-tech-1-4147",
+      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+      "url": "https://github.com/ds-kimi/keytremor"
     },
     {
-      "id": "ai-&-tech-2-5229",
-      "title": "Consider the Lobster [pdf]",
+      "id": "ai-&-tech-2-1531",
+      "title": "Show HN: SVG that boots Linux",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
+      "url": "https://svglinux.pages.dev"
     },
     {
-      "id": "ai-&-tech-3-1669",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "id": "ai-&-tech-3-663",
+      "title": "Ant Colony Simulation",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.air.security/blog-posts/ai-hulud"
+      "url": "https://antcolonysimulation.com/"
     },
     {
-      "id": "techcrunch-ai-0-9984",
-      "title": "Claude users’ biggest request is AI safety",
+      "id": "techcrunch-ai-0-5675",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     },
     {
-      "id": "techcrunch-ai-1-6245",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "id": "techcrunch-ai-1-5632",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
     },
     {
-      "id": "techcrunch-ai-2-2084",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "id": "techcrunch-ai-2-7976",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
     },
     {
-      "id": "techcrunch-ai-3-3133",
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "id": "techcrunch-ai-3-8032",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     }
   ]
 }
