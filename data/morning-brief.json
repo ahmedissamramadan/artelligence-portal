@@ -4,60 +4,60 @@
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-2326",
-      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+      "id": "ai-&-tech-0-6752",
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://openintelligence.foundation/protect-open-models/"
+      "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "id": "ai-&-tech-1-7435",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "id": "ai-&-tech-1-9325",
+      "title": "Micron and Apple expand partnership with American-made memory",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
     },
     {
-      "id": "ai-&-tech-2-9960",
-      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "id": "ai-&-tech-2-6899",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+      "url": "https://arxiv.org/abs/2612.23815"
     },
     {
-      "id": "ai-&-tech-3-3841",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "id": "ai-&-tech-3-2048",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
     },
     {
-      "id": "techcrunch-ai-0-4705",
+      "id": "techcrunch-ai-0-2019",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "id": "techcrunch-ai-1-8669",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "id": "techcrunch-ai-2-5696",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "id": "techcrunch-ai-3-4069",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-    },
-    {
-      "id": "techcrunch-ai-1-4095",
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-    },
-    {
-      "id": "techcrunch-ai-2-3421",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-    },
-    {
-      "id": "techcrunch-ai-3-977",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
     }
   ]
 }
