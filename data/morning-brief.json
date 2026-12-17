@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-6752",
-      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "id": "ai-&-tech-0-4248",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://github.com/saadkamal/opensky"
+      "url": "https://news.ycombinator.com/item?id=50933620"
     },
     {
-      "id": "ai-&-tech-1-9325",
-      "title": "Micron and Apple expand partnership with American-made memory",
+      "id": "ai-&-tech-1-6675",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      "url": "https://news.ycombinator.com/item?id=50933107"
     },
     {
-      "id": "ai-&-tech-2-6899",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "id": "ai-&-tech-2-6771",
+      "title": "Our buildings have grown uglier",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://arxiv.org/abs/2612.23815"
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
     },
     {
-      "id": "ai-&-tech-3-2048",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "id": "ai-&-tech-3-9946",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
     },
     {
-      "id": "techcrunch-ai-0-2019",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "id": "techcrunch-ai-0-7939",
+      "title": "How Higgsfield built a fast-growing business around AI video",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
     },
     {
-      "id": "techcrunch-ai-1-8669",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "id": "techcrunch-ai-1-1468",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
     },
     {
-      "id": "techcrunch-ai-2-5696",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "id": "techcrunch-ai-2-1656",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
     },
     {
-      "id": "techcrunch-ai-3-4069",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "id": "techcrunch-ai-3-3643",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
     }
   ]
 }
