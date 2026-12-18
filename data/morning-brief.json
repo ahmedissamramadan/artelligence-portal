@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-4248",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "id": "ai-&-tech-0-1695",
+      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=50933620"
+      "url": "https://valuationvertigo.com/map"
     },
     {
-      "id": "ai-&-tech-1-6675",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "id": "ai-&-tech-1-5907",
+      "title": "Show HN: Linear Algebra book (with Lean proofs)",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=50933107"
+      "url": "https://math3.tamnd.com/read/a1/"
     },
     {
-      "id": "ai-&-tech-2-6771",
-      "title": "Our buildings have grown uglier",
+      "id": "ai-&-tech-2-7607",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
+      "url": "https://www.fredrin.com"
     },
     {
-      "id": "ai-&-tech-3-9946",
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "id": "ai-&-tech-3-3796",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
     },
     {
-      "id": "techcrunch-ai-0-7939",
-      "title": "How Higgsfield built a fast-growing business around AI video",
+      "id": "techcrunch-ai-0-9871",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     },
     {
-      "id": "techcrunch-ai-1-1468",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "id": "techcrunch-ai-1-6896",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
     },
     {
-      "id": "techcrunch-ai-2-1656",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "id": "techcrunch-ai-2-4588",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
-      "id": "techcrunch-ai-3-3643",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "id": "techcrunch-ai-3-9116",
+      "title": "Mercor acknowledges customers paused projects after security incident",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
     }
   ]
 }
