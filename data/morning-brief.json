@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-1695",
-      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+      "id": "ai-&-tech-0-2913",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://valuationvertigo.com/map"
+      "url": "https://news.ycombinator.com/item?id=50962809"
     },
     {
-      "id": "ai-&-tech-1-5907",
-      "title": "Show HN: Linear Algebra book (with Lean proofs)",
+      "id": "ai-&-tech-1-6581",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://math3.tamnd.com/read/a1/"
+      "url": "https://mlnews.fyi/"
     },
     {
-      "id": "ai-&-tech-2-7607",
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "id": "ai-&-tech-2-8685",
+      "title": "Discord: Enabling Project Phoenix",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.fredrin.com"
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/"
     },
     {
-      "id": "ai-&-tech-3-3796",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "id": "ai-&-tech-3-3174",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://hamel.dev/blog/posts/benchmarks/"
+      "url": "https://opendingo.com/research/2026-11-popular-websites"
     },
     {
-      "id": "techcrunch-ai-0-9871",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "id": "techcrunch-ai-0-4102",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     },
     {
-      "id": "techcrunch-ai-1-6896",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "id": "techcrunch-ai-1-6601",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     },
     {
-      "id": "techcrunch-ai-2-4588",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "id": "techcrunch-ai-2-6781",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
     },
     {
-      "id": "techcrunch-ai-3-9116",
-      "title": "Mercor acknowledges customers paused projects after security incident",
+      "id": "techcrunch-ai-3-3927",
+      "title": "OpenAI adds live video chat to ChatGPT",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     }
   ]
 }
