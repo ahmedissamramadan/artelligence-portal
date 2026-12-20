@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-2913",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "id": "ai-&-tech-0-6914",
+      "title": "TypeScript's new Content Mapper API is a big deal",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=50962809"
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "id": "ai-&-tech-1-6581",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "id": "ai-&-tech-1-2655",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://mlnews.fyi/"
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
     },
     {
-      "id": "ai-&-tech-2-8685",
-      "title": "Discord: Enabling Project Phoenix",
+      "id": "ai-&-tech-2-1994",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/"
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
     },
     {
-      "id": "ai-&-tech-3-3174",
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "id": "ai-&-tech-3-9827",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://opendingo.com/research/2026-11-popular-websites"
+      "url": "https://github.com/gianklug/esp-dect"
     },
     {
-      "id": "techcrunch-ai-0-4102",
+      "id": "techcrunch-ai-0-9945",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "id": "techcrunch-ai-1-1483",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "id": "techcrunch-ai-2-448",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     },
     {
-      "id": "techcrunch-ai-1-6601",
+      "id": "techcrunch-ai-3-3140",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-    },
-    {
-      "id": "techcrunch-ai-2-6781",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-    },
-    {
-      "id": "techcrunch-ai-3-3927",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     }
   ]
 }
