@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-6914",
-      "title": "TypeScript's new Content Mapper API is a big deal",
+      "id": "ai-&-tech-0-4792",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers"
+      "url": "https://actionmeshv2.rsabathier.com/"
     },
     {
-      "id": "ai-&-tech-1-2655",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "id": "ai-&-tech-1-181",
+      "title": "Working on Servo and improving the web platform for everyone",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
     },
     {
-      "id": "ai-&-tech-2-1994",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "id": "ai-&-tech-2-6016",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739"
     },
     {
-      "id": "ai-&-tech-3-9827",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "id": "ai-&-tech-3-6152",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://github.com/gianklug/esp-dect"
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU"
     },
     {
-      "id": "techcrunch-ai-0-9945",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "id": "techcrunch-ai-0-7098",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
     },
     {
-      "id": "techcrunch-ai-1-1483",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "id": "techcrunch-ai-1-1940",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
     },
     {
-      "id": "techcrunch-ai-2-448",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "id": "techcrunch-ai-2-9896",
+      "title": "US Senate passes new chip export controls",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     },
     {
-      "id": "techcrunch-ai-3-3140",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "id": "techcrunch-ai-3-1769",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
     }
   ]
 }
