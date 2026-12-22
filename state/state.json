@@ -1,90 +1,78 @@
 {
   "date": "2026-12-22",
-  "updated_label_ar": "٤:٣٥ ص",
-  "updated_label_en": "04:35",
+  "updated_label_ar": "٥:٢٥ ص",
+  "updated_label_en": "05:25",
   "running": [
     {
       "title_ar": "تطبيق الأندرويد",
       "title_en": "The Android app",
-      "detail_ar": "شاشة رئيسية جديدة: صندوق واحد فوق، والحالة تحته",
-      "detail_en": "New home screen: one box on top, the state under it"
+      "detail_ar": "المرحلة: شاشة رئيسية جديدة",
+      "detail_en": "Phase: a new home screen"
     },
     {
       "title_ar": "المتحف البصري",
       "title_en": "Visual museum",
-      "detail_ar": "١٠ مجموعات من ١١ بصورها الحقيقية",
-      "detail_en": "10 of 11 collections with their real images"
-    },
-    {
-      "title_ar": "المحتوى",
-      "title_en": "Content",
-      "detail_ar": "أول بوست مستني مراجعتك قبل النشر",
-      "detail_en": "The first post waits for your review before it goes out"
+      "detail_ar": "١٠ مجموعات من ١١ منشورة بصورها",
+      "detail_en": "10 of 11 collections published with their images"
     },
     {
       "title_ar": "نور",
       "title_en": "Nour",
-      "detail_ar": "تجربة مع شخص واحد بره الدايرة",
-      "detail_en": "A test with one person outside the circle"
+      "detail_ar": "المرحلة: تجربة أولى مع مستخدم",
+      "detail_en": "Phase: a first user test"
     },
     {
-      "title_ar": "أول عميل أتمتة",
-      "title_en": "The first automation client",
-      "detail_ar": "٣ رسائل من موبايلك، وبعدها متابعة",
-      "detail_en": "3 messages from your phone, then a follow-up"
+      "title_ar": "المحتوى",
+      "title_en": "Content",
+      "detail_ar": "المرحلة: أول بوست",
+      "detail_en": "Phase: the first post"
+    },
+    {
+      "title_ar": "الهَب والعرض",
+      "title_en": "Hub and deck",
+      "detail_ar": "منشورين ولايف",
+      "detail_en": "Published and live"
     }
   ],
   "waiting": [
     {
-      "title_ar": "قرار سوبابيز",
-      "title_en": "The Supabase decision",
-      "detail_ar": "نسيب الاثنين شغالين ولا نوقف واحد؟",
-      "detail_en": "Keep both running, or stop one?"
+      "title_ar": "المتحف البصري",
+      "title_en": "Visual museum",
+      "detail_ar": "مجموعة واحدة لسه من غير صور",
+      "detail_en": "One collection still has no images"
     },
     {
-      "title_ar": "KHEM",
-      "title_en": "KHEM",
-      "detail_ar": "دورك: مالك ولا شريك ولا مصمم؟",
-      "detail_en": "Your role: owner, partner or designer?"
+      "title_ar": "نور",
+      "title_en": "Nour",
+      "detail_ar": "محتاج تجربة مع شخص بره الدايرة",
+      "detail_en": "Needs a test with someone outside the circle"
     },
     {
-      "title_ar": "الموقع الشخصي",
-      "title_en": "The personal site",
-      "detail_ar": "توكن جيت هاب جديد ينزل النسخة النضيفة",
-      "detail_en": "A new GitHub token to publish the clean build"
-    },
-    {
-      "title_ar": "WASL",
-      "title_en": "WASL",
-      "detail_ar": "قايمة المستثمرين، والدومين ينقل ولا يفضل؟",
-      "detail_en": "The investor list, and does the domain move?"
-    },
-    {
-      "title_ar": "المساعد الشخصي",
-      "title_en": "The personal assistant",
-      "detail_ar": "توكن تيليجرام ومفتاح جيميناي",
-      "detail_en": "A Telegram token and a Gemini key"
+      "title_ar": "تطبيق الأندرويد",
+      "title_en": "The Android app",
+      "detail_ar": "محتاج رأيك في الشكل الجديد",
+      "detail_en": "Needs your view on the new look"
     }
   ],
   "done_today": [
     {
       "title_ar": "٥ صفحات مجموعات",
       "title_en": "5 collection pages",
-      "detail_ar": "اتنشروا واتأكدوا من بره",
-      "detail_en": "Published and checked from outside"
+      "detail_ar": "اتنشروا ولايف",
+      "detail_en": "Published and live"
+    },
+    {
+      "title_ar": "تطبيق ٢.٠.١٠٤",
+      "title_en": "App 2.0.104",
+      "detail_ar": "تاب البوابة",
+      "detail_en": "The portal tab"
     },
     {
       "title_ar": "الهَب والعرض",
       "title_en": "Hub and deck",
-      "detail_ar": "لايف على Pages",
-      "detail_en": "Live on Pages"
-    },
-    {
-      "title_ar": "التطبيق ٢.٠.١٠٤",
-      "title_en": "App 2.0.104",
-      "detail_ar": "تاب البوابة وحالة هادية بدل الشريط الأحمر",
-      "detail_en": "The portal tab, and a calm state instead of the red bar"
+      "detail_ar": "اتفتحوا للناس",
+      "detail_en": "Opened to the public"
     }
   ],
-  "generated_at": "2026-12-22T04:43:45+0200"
+  "generated_at": "2026-12-22T05:24:17+0200"
 }
