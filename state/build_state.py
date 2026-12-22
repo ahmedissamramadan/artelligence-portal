@@ -24,10 +24,20 @@ CAIRO = timezone(timedelta(hours=2))
 
 # Never publishable, in either language, in any field.
 BLOCKED_TERMS = [
+    # People and counterparties, in either language.
     "tohamy", "tahami", "توهامي", "طحامي",
     "sindian", "سنديان",
     "ashraf", "أشرف",
     "hesham", "هشام",
+    "partner", "شريك", "ownership", "ملكية", "investor", "مستثمر", "استثمار",
+    "client", "عميل", "counterparty", "طرف",
+    # Account, access and setup: never in a public file, however it is phrased.
+    "token", "توكن", "key", "مفتاح", "account", "حساب", "login", "دخول",
+    "password", "باسورد", "supabase", "سوبابيز", "billing", "فاتورة",
+    # Decisions, terms and money.
+    "decision", "قرار", "domain", "دومين", "contract", "عقد", "equity", "أسهم",
+    "khem",
+    # Health and personal life.
     "health", "hospital", "diagnosis", "صحة", "مرض", "مستشفى", "علاج",
     "salary", "راتب", "معاش",
 ]
