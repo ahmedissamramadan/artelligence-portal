@@ -1,0 +1,15 @@
+name: State file check
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    branches: ['main']
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse anything the public state file must never contain
+        run: python3 state/build_state.py --check
