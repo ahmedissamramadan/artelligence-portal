@@ -37,6 +37,8 @@ BLOCKED_TERMS = [
     # Decisions, terms and money.
     "decision", "قرار", "domain", "دومين", "contract", "عقد", "equity", "أسهم",
     "khem",
+    # The exact decisions that were leaking, kept as phrases so they cannot slip back in.
+    "نسيب الاثنين", "نوقف واحد", "الدومين ينقل", "مالك ولا شريك", "قايمة المستثمرين",
     # Health and personal life.
     "health", "hospital", "diagnosis", "صحة", "مرض", "مستشفى", "علاج",
     "salary", "راتب", "معاش",
@@ -130,9 +132,15 @@ def main():
     text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     if check_only:
         current = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
-        # generated_at moves on every run, so compare everything else.
-        strip = lambda blob: re.sub(r'\s*"generated_at": "[^"]*",\n', "", blob)
-        if strip(current) != strip(text):
+        # generated_at moves on every run, so compare the parsed content without it.
+        def without_stamp(blob):
+            try:
+                parsed = json.loads(blob)
+            except Exception:
+                return None
+            parsed.pop("generated_at", None)
+            return parsed
+        if without_stamp(current) != without_stamp(text):
             print("state.json is out of date with state_source.json; run the build", file=sys.stderr)
             return 1
         print("state.json is current and clean")
