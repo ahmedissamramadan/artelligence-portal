@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-4792",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "id": "ai-&-tech-0-3410",
+      "title": "A Language Model Built by Hand",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://actionmeshv2.rsabathier.com/"
+      "url": "https://www.vals.ai/research/hand-built-language-model"
     },
     {
-      "id": "ai-&-tech-1-181",
-      "title": "Working on Servo and improving the web platform for everyone",
+      "id": "ai-&-tech-1-1892",
+      "title": "A Little Gift: Inboxctl",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+      "url": "https://xlii.space/eng/little-gift-inboxctl/"
     },
     {
-      "id": "ai-&-tech-2-6016",
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "id": "ai-&-tech-2-9209",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739"
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code"
     },
     {
-      "id": "ai-&-tech-3-6152",
-      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "id": "ai-&-tech-3-8365",
+      "title": "Astra Refuses to Write Code",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU"
+      "url": "https://news.ycombinator.com/item?id=51004152"
     },
     {
-      "id": "techcrunch-ai-0-7098",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "id": "techcrunch-ai-0-3700",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
-      "id": "techcrunch-ai-1-1940",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "id": "techcrunch-ai-1-1741",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
     },
     {
-      "id": "techcrunch-ai-2-9896",
-      "title": "US Senate passes new chip export controls",
+      "id": "techcrunch-ai-2-3637",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
     },
     {
-      "id": "techcrunch-ai-3-1769",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "id": "techcrunch-ai-3-9310",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
     }
   ]
 }
