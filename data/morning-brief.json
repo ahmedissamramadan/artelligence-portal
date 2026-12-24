@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-3006",
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "id": "ai-&-tech-0-1745",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
-      "id": "ai-&-tech-1-3606",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "id": "ai-&-tech-1-1368",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51021542"
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
     },
     {
-      "id": "ai-&-tech-2-3717",
-      "title": "Are We Starting to Talk Like Chatbots?",
+      "id": "ai-&-tech-2-5005",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"
+      "url": "https://mackgrenfell.com/berlin-wall"
     },
     {
-      "id": "ai-&-tech-3-9464",
-      "title": "The PhD System in Mathematics",
+      "id": "ai-&-tech-3-5082",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
     },
     {
-      "id": "techcrunch-ai-0-2896",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "id": "techcrunch-ai-0-9900",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
-      "id": "techcrunch-ai-1-1746",
-      "title": "AI agents are asking questions about their consciousness",
+      "id": "techcrunch-ai-1-247",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     },
     {
-      "id": "techcrunch-ai-2-3781",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "id": "techcrunch-ai-2-4006",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
-      "id": "techcrunch-ai-3-3300",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "id": "techcrunch-ai-3-4730",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     }
   ]
 }
