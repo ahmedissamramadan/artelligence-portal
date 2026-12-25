@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-1745",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "id": "ai-&-tech-0-3980",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "url": "https://yle.fi/a/74-20264001"
     },
     {
-      "id": "ai-&-tech-1-1368",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "id": "ai-&-tech-1-7624",
+      "title": "CollectWise (YC F24) Is Hiring",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
     },
     {
-      "id": "ai-&-tech-2-5005",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "id": "ai-&-tech-2-5468",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://mackgrenfell.com/berlin-wall"
+      "url": "https://regolith-desktop.com/"
     },
     {
-      "id": "ai-&-tech-3-5082",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "id": "ai-&-tech-3-7133",
+      "title": "Evenlab, a new color space",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+      "url": "https://meetevenlab.vercel.app/"
     },
     {
-      "id": "techcrunch-ai-0-9900",
+      "id": "techcrunch-ai-0-2626",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "id": "techcrunch-ai-1-4942",
+      "title": "Why tech made us feel insane this year",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "id": "techcrunch-ai-2-3422",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "id": "techcrunch-ai-3-3206",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-    },
-    {
-      "id": "techcrunch-ai-1-247",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-    },
-    {
-      "id": "techcrunch-ai-2-4006",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
-      "id": "techcrunch-ai-3-4730",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     }
   ]
 }
