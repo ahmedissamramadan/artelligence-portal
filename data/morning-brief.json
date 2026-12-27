@@ -1,35 +1,63 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "techcrunch-ai-0-5111",
+      "id": "ai-&-tech-0-7738",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "id": "ai-&-tech-1-3479",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+    },
+    {
+      "id": "ai-&-tech-2-5369",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+      "id": "ai-&-tech-3-1970",
+      "title": "Ask HN: Writing a Book",
+      "category": "AI & Tech",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://news.ycombinator.com/item?id=51071910"
+    },
+    {
+      "id": "techcrunch-ai-0-4101",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "id": "techcrunch-ai-1-3690",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "id": "techcrunch-ai-2-6479",
       "title": "2026 was the year AI pace-quitting became a thing",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     },
     {
-      "id": "techcrunch-ai-1-2257",
+      "id": "techcrunch-ai-3-4799",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-    },
-    {
-      "id": "techcrunch-ai-2-6848",
-      "title": "Why tech made us feel insane this year",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-    },
-    {
-      "id": "techcrunch-ai-3-6002",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     }
   ]
 }
