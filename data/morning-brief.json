@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-7738",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "id": "ai-&-tech-0-659",
+      "title": "OpenSSH 10.7 Released",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://eprint.iacr.org/2026/3595"
+      "url": "https://www.openssh.org/releasenotes.html"
     },
     {
-      "id": "ai-&-tech-1-3479",
-      "title": "Asahi Linux Progress Linux 7.4",
+      "id": "ai-&-tech-1-5101",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
     },
     {
-      "id": "ai-&-tech-2-5369",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "id": "ai-&-tech-2-7383",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.nippon.com/en/articles/-/58275"
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
     },
     {
-      "id": "ai-&-tech-3-1970",
-      "title": "Ask HN: Writing a Book",
+      "id": "ai-&-tech-3-6964",
+      "title": "SomebodyGPT – Humans Replace AI",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51071910"
+      "url": "https://somebodygpt.com/"
     },
     {
-      "id": "techcrunch-ai-0-4101",
+      "id": "techcrunch-ai-0-1004",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "id": "techcrunch-ai-1-990",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "id": "techcrunch-ai-2-2988",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "id": "techcrunch-ai-3-7925",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-    },
-    {
-      "id": "techcrunch-ai-1-3690",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-    },
-    {
-      "id": "techcrunch-ai-2-6479",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-    },
-    {
-      "id": "techcrunch-ai-3-4799",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     }
   ]
 }
