@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-659",
-      "title": "OpenSSH 10.7 Released",
+      "id": "ai-&-tech-0-8832",
+      "title": "Ask HN: Why Build a Software Factory?",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.openssh.org/releasenotes.html"
+      "url": "https://news.ycombinator.com/item?id=51103021"
     },
     {
-      "id": "ai-&-tech-1-5101",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "id": "ai-&-tech-1-5039",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
     },
     {
-      "id": "ai-&-tech-2-7383",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "id": "ai-&-tech-2-6251",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
-      "id": "ai-&-tech-3-6964",
-      "title": "SomebodyGPT – Humans Replace AI",
+      "id": "ai-&-tech-3-312",
+      "title": "Those times the US military tried to shoot down the planet Venus",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://somebodygpt.com/"
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
     },
     {
-      "id": "techcrunch-ai-0-1004",
+      "id": "techcrunch-ai-0-3484",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "id": "techcrunch-ai-1-7199",
+      "title": "Can a word-guessing game keep AI under control?",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "id": "techcrunch-ai-2-1941",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "id": "techcrunch-ai-3-665",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-    },
-    {
-      "id": "techcrunch-ai-1-990",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    {
-      "id": "techcrunch-ai-2-2988",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "id": "techcrunch-ai-3-7925",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     }
   ]
 }
