@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-8832",
-      "title": "Ask HN: Why Build a Software Factory?",
+      "id": "ai-&-tech-0-2626",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51103021"
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
     },
     {
-      "id": "ai-&-tech-1-5039",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "id": "ai-&-tech-1-6107",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      "url": "https://arxiv.org/abs/2612.42643"
     },
     {
-      "id": "ai-&-tech-2-6251",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "id": "ai-&-tech-2-6179",
+      "title": "Beating Neural Nets with Code",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
-      "id": "ai-&-tech-3-312",
-      "title": "Those times the US military tried to shoot down the planet Venus",
+      "id": "ai-&-tech-3-349",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/"
     },
     {
-      "id": "techcrunch-ai-0-3484",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "id": "techcrunch-ai-0-3221",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "id": "techcrunch-ai-1-7199",
-      "title": "Can a word-guessing game keep AI under control?",
+      "id": "techcrunch-ai-1-1894",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
-      "id": "techcrunch-ai-2-1941",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "id": "techcrunch-ai-2-3767",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
-      "id": "techcrunch-ai-3-665",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "id": "techcrunch-ai-3-9217",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     }
   ]
 }
