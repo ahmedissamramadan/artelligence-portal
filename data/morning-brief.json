@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-2626",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "id": "ai-&-tech-0-3047",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
     },
     {
-      "id": "ai-&-tech-1-6107",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "id": "ai-&-tech-1-5193",
+      "title": "Tell HN: Happy New Year",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://arxiv.org/abs/2612.42643"
+      "url": "https://news.ycombinator.com/item?id=51130763"
     },
     {
-      "id": "ai-&-tech-2-6179",
-      "title": "Beating Neural Nets with Code",
+      "id": "ai-&-tech-2-3022",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/"
+      "url": "https://news.ycombinator.com/item?id=51130664"
     },
     {
-      "id": "ai-&-tech-3-349",
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "id": "ai-&-tech-3-82",
+      "title": "ARTEX attacks and how to stop them",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/"
+      "url": "https://stopartex.com/ttps"
     },
     {
-      "id": "techcrunch-ai-0-3221",
+      "id": "techcrunch-ai-0-5587",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "id": "techcrunch-ai-1-2654",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "id": "techcrunch-ai-1-1894",
+      "id": "techcrunch-ai-2-8640",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
-      "id": "techcrunch-ai-2-3767",
+      "id": "techcrunch-ai-3-4259",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-    },
-    {
-      "id": "techcrunch-ai-3-9217",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     }
   ]
 }
