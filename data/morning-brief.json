@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-3047",
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "id": "ai-&-tech-0-7566",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
+      "url": "https://news.ycombinator.com/item?id=51146328"
     },
     {
-      "id": "ai-&-tech-1-5193",
-      "title": "Tell HN: Happy New Year",
+      "id": "ai-&-tech-1-108",
+      "title": "localhost has automatic subdomains",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51130763"
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
-      "id": "ai-&-tech-2-3022",
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "id": "ai-&-tech-2-8170",
+      "title": "How not to release historic source code",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51130664"
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     },
     {
-      "id": "ai-&-tech-3-82",
-      "title": "ARTEX attacks and how to stop them",
+      "id": "ai-&-tech-3-3262",
+      "title": "Tell HN: You can't ever change your Anthropic email",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://stopartex.com/ttps"
+      "url": "https://news.ycombinator.com/item?id=51145835"
     },
     {
-      "id": "techcrunch-ai-0-5587",
+      "id": "techcrunch-ai-0-9577",
+      "title": "AI is coming up with math that even experts find strange",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "id": "techcrunch-ai-1-4069",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "id": "techcrunch-ai-2-5987",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
     },
     {
-      "id": "techcrunch-ai-1-2654",
+      "id": "techcrunch-ai-3-1286",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-    },
-    {
-      "id": "techcrunch-ai-2-8640",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-    },
-    {
-      "id": "techcrunch-ai-3-4259",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     }
   ]
 }
