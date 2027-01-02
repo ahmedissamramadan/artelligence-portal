@@ -1,63 +1,63 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "updated_at": "07:00 EET",
   "summary": "نشرة Artelligence الصباحية المحدثة ذاتيا من المصادر التقنية العالمية.",
   "items": [
     {
-      "id": "ai-&-tech-0-7566",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "id": "ai-&-tech-0-9937",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51146328"
+      "url": "https://font.subf.dev/?v=8"
     },
     {
-      "id": "ai-&-tech-1-108",
-      "title": "localhost has automatic subdomains",
+      "id": "ai-&-tech-1-2315",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
     },
     {
-      "id": "ai-&-tech-2-8170",
-      "title": "How not to release historic source code",
+      "id": "ai-&-tech-2-9452",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
     },
     {
-      "id": "ai-&-tech-3-3262",
-      "title": "Tell HN: You can't ever change your Anthropic email",
+      "id": "ai-&-tech-3-5786",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "category": "AI & Tech",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://news.ycombinator.com/item?id=51145835"
+      "url": "https://ghost.hack.build"
     },
     {
-      "id": "techcrunch-ai-0-9577",
+      "id": "techcrunch-ai-0-4077",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "category": "TechCrunch AI",
+      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "id": "techcrunch-ai-1-5957",
       "title": "AI is coming up with math that even experts find strange",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
-      "id": "techcrunch-ai-1-4069",
+      "id": "techcrunch-ai-2-9061",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
-      "id": "techcrunch-ai-2-5987",
+      "id": "techcrunch-ai-3-582",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "category": "TechCrunch AI",
       "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
-    },
-    {
-      "id": "techcrunch-ai-3-1286",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "category": "TechCrunch AI",
-      "impact": "مستجد خارجي مرصود تلقائيا لمتابعة السوق والتقنية.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     }
   ]
 }
